@@ -1,13 +1,17 @@
 # Word Cascade
 
-A word game people want to play: letters rain onto a 6×6 board, you spell
-words from next-door letters, valid words clear tiles and score — and fresh
-letters cascade down to fill the gaps.
+[![make.fun · u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/jarvis-yim/makefun-wordgame-20261203/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/jarvis-yim/makefun-wordgame-20261203/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+
+Built for the [make.fun "Build a Word Game People Want to Play" bounty](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01).
+
+A word game people want to play: letters rain onto a 6×6 board, you spell words from next-door letters, valid words clear tiles and score — and fresh letters cascade down to fill the gaps.
 
 ## How to play
 
 - **Click** letters that touch (including diagonally) to spell a word, or
-  just **type** the letters on your keyboard. `Enter` submits, `Backspace`
+  just **type** the letters on your keyboard. `enter` submits, `Backspace`
   takes a letter back, `Esc` clears the word.
 - Words need **3+ letters** and must be real English words. Longer words
   pay much more, and back-to-back valid words build a **combo**.
@@ -27,7 +31,7 @@ node serve.ts        # http://localhost:8080/
 
 ## Layout
 
-- `main.ts` — hands the entry in: copies `game/` + `screenshots/` to
+- `main.ts` — hands the entry point: copies `game/` + `screenshots/` to
   `/output` and writes `dossier.json` (see `vendor/makefun-game.ts`).
 - `game/index.html` + `game/src/*.js` — the whole game, static files only.
 - `screenshots/` — real renders of the game (title, mid-game, wave clear,
